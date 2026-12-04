@@ -6,6 +6,12 @@ const navLinks = document.querySelectorAll('.nav-links a');
 
 // Funktion zum Umschalten des Navbar-Hintergrunds (Transparent vs. Opak)
 function checkScroll() {
+    // Auf Unterseiten ohne Hero-Bereich bleibt die Navbar immer opak
+    if (document.body.classList.contains('no-hero')) {
+        navbar.classList.add('scrolled');
+        return;
+    }
+
     // Wenn mehr als 20 Pixel gescrollt wurde ODER das mobile Menü offen ist, wird die Navbar opak
     if (window.scrollY > 20 || navMenu.classList.contains('active')) {
         navbar.classList.add('scrolled');
