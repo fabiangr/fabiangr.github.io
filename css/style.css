@@ -293,6 +293,21 @@ h1, h2, h3, h4 {
     border-color: var(--color-off-white);
 }
 
+/* CTA auf hellem Hintergrund (Kontakt-Bereich) */
+.cta-solid {
+    background-color: var(--color-primary);
+    color: var(--color-off-white);
+}
+
+.cta-solid:hover {
+    background-color: var(--color-text-light);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-cta {
+    margin-top: 2.5rem;
+}
+
 /* ==========================================================================
    SEKTIONEN & LAYOUT
    ========================================================================== */
