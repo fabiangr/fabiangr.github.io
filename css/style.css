@@ -356,26 +356,59 @@ h1, h2, h3, h4 {
     margin: 0;
 }
 
-.bullet-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 2rem;
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
 }
 
-.bullet-list li {
-    position: relative;
-    padding-left: 2rem;
-    margin-bottom: 1.2rem;
-    font-size: 1.1rem;
+.service-card {
+    background-color: var(--color-off-white);
+    border: 1px solid rgba(61, 74, 86, 0.08);
+    border-radius: 4px;
+    padding: 1.5rem 1.8rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
 }
 
-.bullet-list li::before {
-    content: "■";
-    position: absolute;
-    left: 0;
-    color: var(--color-accent-blue);
-    font-size: 0.9rem;
-    top: -1px;
+.service-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.service-card h3::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    background-color: var(--color-accent-blue);
+    flex-shrink: 0;
+}
+
+.service-card p {
+    margin: 0;
+    color: var(--color-text-light);
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.principle-item strong {
+    display: block;
+    font-family: var(--font-headings);
+    color: var(--color-primary);
+    margin-bottom: 0.25rem;
+}
+
+.principle-item span {
+    color: var(--color-text-light);
 }
 
 /* ==========================================================================
@@ -559,6 +592,11 @@ footer a:hover {
     .profile-grid {
         grid-template-columns: 1fr;
         gap: 2.5rem;
+    }
+
+    .services-grid,
+    .principles-grid {
+        grid-template-columns: 1fr;
     }
 
     .profile-image-wrapper::before {
