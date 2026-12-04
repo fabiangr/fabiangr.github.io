@@ -84,7 +84,7 @@ h1, h2, h3, h4 {
 
 .section-tagline {
     display: block;
-    font-family: var(--font-headings), sans-serif;
+    font-family: var(--font-headings);
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 2px;
