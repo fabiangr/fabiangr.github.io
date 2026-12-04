@@ -44,8 +44,18 @@ navLinks.forEach(link => {
     });
 });
 
-// Überwacht das Scrollen des Nutzers auf der Seite
-window.addEventListener('scroll', checkScroll);
+// Überwacht das Scrollen des Nutzers – mit requestAnimationFrame gedrosselt und passiv
+let scrollScheduled = false;
+
+window.addEventListener('scroll', () => {
+    if (scrollScheduled) return;
+
+    scrollScheduled = true;
+    window.requestAnimationFrame(() => {
+        checkScroll();
+        scrollScheduled = false;
+    });
+}, { passive: true });
 
 // Einmal beim Laden ausführen, falls der User die Seite mitten drin neu lädt
 checkScroll();
