@@ -293,14 +293,18 @@ h1, h2, h3, h4 {
     border-color: var(--color-off-white);
 }
 
-/* CTA auf hellem Hintergrund (Kontakt-Bereich) */
-.cta-solid {
+/* CTA auf hellem Hintergrund (Kontakt-Bereich).
+   Höhere Spezifität als .content-section a, damit die Textfarbe stimmt. */
+.cta-button.cta-solid,
+.cta-button.cta-solid:visited {
     background-color: var(--color-primary);
     color: var(--color-off-white);
 }
 
-.cta-solid:hover {
+.cta-button.cta-solid:hover,
+.cta-button.cta-solid:focus {
     background-color: var(--color-text-light);
+    color: var(--color-off-white);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
 }
 
