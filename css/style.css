@@ -391,15 +391,32 @@ h1, h2, h3, h4 {
 .principles-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1rem 2.5rem;
+    gap: 2rem 3rem;
     margin-bottom: 2rem;
+}
+
+/* Editorial-Nummerierung mit feiner Akzentlinie oben */
+.principle-item {
+    border-top: 2px solid rgba(164, 194, 212, 0.45);
+    padding-top: 1.25rem;
+}
+
+.principle-number {
+    display: block;
+    font-family: var(--font-headings);
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-accent-blue);
+    margin-bottom: 0.75rem;
 }
 
 .principle-item strong {
     display: block;
     font-family: var(--font-headings);
+    font-size: 1.05rem;
     color: var(--color-primary);
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.35rem;
 }
 
 .principle-item span {
