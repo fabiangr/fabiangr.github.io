@@ -202,6 +202,7 @@ h1, h2, h3, h4 {
 .hero-section {
     position: relative;
     height: 100vh;
+    height: 100svh;
     background-image: url('../img/hero.webp');
     background-size: cover;
     background-position: center;
@@ -475,6 +476,7 @@ footer a:hover {
         left: 0;
         width: 100%;
         height: calc(100vh - 63px);
+        height: calc(100svh - 63px);
         background-color: var(--color-bg-warm);
         flex-direction: column;
         align-items: center;
@@ -537,6 +539,45 @@ footer a:hover {
 
     .content-section {
         padding: 5rem 0;
+    }
+}
+
+/* ==========================================================================
+   ZUGÄNGLICHKEIT (Fokus-Styles, Skip-Link, Reduzierte Bewegung)
+   ========================================================================== */
+:focus-visible {
+    outline: 3px solid var(--color-accent-mint);
+    outline-offset: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 1rem;
+    z-index: 3000;
+    background-color: var(--color-primary);
+    color: var(--color-off-white);
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: var(--font-headings);
+}
+
+.skip-link:focus {
+    left: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }
 
