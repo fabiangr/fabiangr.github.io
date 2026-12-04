@@ -14,18 +14,25 @@ function checkScroll() {
     }
 }
 
+// Helfer: Menü-Zustand setzen (inkl. A11y-Attribute für Screenreader)
+function setMobileMenu(open) {
+    mobileMenuBtn.classList.toggle('active', open);
+    navMenu.classList.toggle('active', open);
+    mobileMenuBtn.setAttribute('aria-expanded', String(open));
+    mobileMenuBtn.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+}
+
 // Event Listener für den Hamburger-Button (Mobilgeräte)
 mobileMenuBtn.addEventListener('click', () => {
-    mobileMenuBtn.classList.toggle('active');
-    navMenu.classList.toggle('active');
+    const isOpen = !navMenu.classList.contains('active');
+    setMobileMenu(isOpen);
     checkScroll(); // Zustand direkt prüfen, damit geöffnete Mobil-Menüs nie transparent im Hintergrund sind
 });
 
 // Schließt das Menü automatisch, wenn ein Link angeklickt wird
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
-        mobileMenuBtn.classList.remove('active');
-        navMenu.classList.remove('active');
+        setMobileMenu(false);
         // Nach dem Klick gleitet die Seite zum Anker – die Navbar soll sofort opak werden
         navbar.classList.add('scrolled');
     });
