@@ -203,7 +203,7 @@ h1, h2, h3, h4 {
     position: relative;
     height: 100vh;
     height: 100svh;
-    background-image: url('../img/hero.webp');
+    background-image: url('../img/hero-1280.webp');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -213,6 +213,13 @@ h1, h2, h3, h4 {
     text-align: center;
     color: var(--color-off-white);
     padding: 0 1rem;
+}
+
+/* Größeres Hero-Bild nur auf großen Bildschirmen laden */
+@media (min-width: 1024px) {
+    .hero-section {
+        background-image: url('../img/hero.webp');
+    }
 }
 
 .hero-overlay {
