@@ -25,10 +25,6 @@ und ein kurzer Blick auf meine Arbeitsweise.
 - **Datensparsam:** keine Cookies, kein Analytics, keine externen Requests.
 - **Barrierearm:** Tastaturbedienung, Skip-Link und reduzierte Bewegung werden respektiert.
 
-<p align="center">
-  <img src="img/og-image.png" width="640" alt="Vorschaukarte der Website: Fabian Grote – IT-Beratung in Bremen">
-</p>
-
 ## Inhalt
 
 - [Was ist das?](#was-ist-das)
