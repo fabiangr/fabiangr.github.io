@@ -7,7 +7,7 @@
 
 # fabiangrote.de
 
-Website der IT-Beratung Fabian Grote in Bremen — statisch, schnell und ohne Tracking.
+Meine persönliche Website — statisch, schnell und ohne Tracking.
 
 [![Hosting: GitHub Pages](https://img.shields.io/badge/hosting-GitHub%20Pages-181717?logo=github)](https://pages.github.com)
 [![Stack: HTML + CSS + Vanilla JS](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20Vanilla%20JS-e34f26)](#gestaltung-und-technik)
